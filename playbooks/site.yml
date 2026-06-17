@@ -1,0 +1,14 @@
+---
+- name: Install Apache on Slave1
+  hosts: apache
+  become: yes
+
+  roles:
+    - apache
+
+- name: Install NGINX on Slave2
+  hosts: nginx
+  become: yes
+
+  roles:
+    - nginx
